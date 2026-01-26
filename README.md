@@ -18,7 +18,7 @@ Main Features:
 
 • Bill payments
 
-2️⃣ Agile Methodology Used
+ Agile Methodology Used
 
 The project follows the Scrum framework, which includes:
 

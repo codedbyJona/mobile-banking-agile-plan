@@ -90,10 +90,6 @@ Each user story includes:
 
 
 
-⸻
-
-
-
 Sprint Planning
 
 
@@ -126,7 +122,7 @@ The project board contains the following columns:
 
 • In Progress
 
-     •    Review
+  •    Review
 
 • Done
 
